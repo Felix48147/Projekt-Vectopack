@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VECTOPACK Maschinenbau GmbH – Palettieranlagen & Haubenstretcher</title>
+<meta name="description" content="VECTOPACK Maschinenbau GmbH: Gesamtanbieter für schüttguttechnische Komplettlinien in der Verpackungsindustrie – vom Abfüllen über das Palettieren bis zum Stretchwickeln.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0F2A43; --orange:#F26B1D; --grey:#5B6B7A; --white:#FFFFFF;
+  --mist:#EDF1F4; --line:#D5DDE4; --blue-2:#17395A;
+  --font:'Barlow','Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--font);color:var(--blue);background:var(--white);line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:34px;height:auto}
+.word{font-weight:800;font-size:26px;letter-spacing:.02em;line-height:1}
+.word b{color:var(--orange);font-weight:800}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:16px;color:var(--grey)}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--orange);color:var(--blue);font-weight:700;text-decoration:none;padding:13px 26px;font-size:17px;border:2px solid var(--orange);transition:background .2s,color .2s}
+.btn:hover{background:var(--blue);color:var(--white);border-color:var(--blue)}
+nav .btn{padding:8px 18px;font-size:15px;color:var(--blue)}
+nav .btn:hover{color:var(--white)}
+.btn.ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{background:var(--white);color:var(--blue);border-color:var(--white)}
+
+/* Hero */
+.hero{background:var(--blue);color:var(--white);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:560px;padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;font-weight:800;letter-spacing:-.01em;max-width:15ch}
+.hero p{margin-top:24px;max-width:52ch;color:#C9D4DE;font-size:20px}
+.hero .cta{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
+.hero-v{justify-self:center;width:min(100%,400px)}
+.hero-v svg{width:100%;height:auto;display:block}
+.hero-v .b{transform-origin:left center;animation:bar .7s cubic-bezier(.2,.8,.2,1) both}
+.hero-v .b2{animation-delay:.15s}.hero-v .b3{animation-delay:.3s}
+@keyframes bar{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
+
+/* Sections */
+section{padding:96px 0}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;font-weight:800;max-width:20ch}
+.lead{margin-top:18px;color:var(--grey);max-width:60ch}
+.mist{background:var(--mist)}
+
+/* Prozesskette */
+.chain{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.step{background:var(--white);padding:34px 30px 36px;border-top:6px solid var(--blue);position:relative}
+.step:nth-child(2){border-top-color:var(--grey)}
+.step:nth-child(3){border-top-color:var(--orange)}
+.step + .step{margin-left:-1px;border-left:1px solid var(--line)}
+.step .n{font-weight:800;font-size:15px;color:var(--grey)}
+.step h3{font-size:26px;line-height:1.15;margin:8px 0 12px;font-weight:700}
+.step p{color:var(--grey);font-size:17px}
+.step .model{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-weight:700;font-size:19px}
+.step .model span{display:block;font-weight:500;font-size:14px;color:var(--grey)}
+
+/* Tabelle */
+.tablewrap{margin-top:48px;overflow-x:auto;background:var(--white)}
+table{width:100%;border-collapse:collapse;min-width:720px}
+th,td{text-align:left;padding:18px 24px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--blue);color:var(--white);font-weight:600;font-size:16px;border-bottom:4px solid var(--orange)}
+tbody th{font-weight:600;color:var(--grey);font-size:16px}
+td:nth-child(2){font-weight:800;font-size:20px}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.note{margin-top:20px;color:var(--grey);font-size:16px}
+
+/* Über uns */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.facts{display:grid;gap:0}
+.facts div{padding:22px 0;border-bottom:1px solid var(--line)}
+.facts div:first-child{padding-top:0}
+.facts strong{display:block;font-size:22px;font-weight:700}
+.facts span{color:var(--grey);font-size:17px}
+
+/* Kontakt */
+.contact{background:var(--blue);color:var(--white)}
+.contact .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.contact p{color:#C9D4DE;margin-top:14px;max-width:48ch}
+
+footer{background:#0A1E31;color:#9FB0BF;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .word{color:var(--white);font-size:20px}
+
+/* Chatbot */
+.chat{position:fixed;right:24px;bottom:24px;z-index:50;display:flex;align-items:center;gap:12px;text-decoration:none}
+.chat .tip{background:var(--blue);color:var(--white);font-weight:600;font-size:15px;padding:9px 16px;opacity:0;transform:translateX(8px);transition:.2s;pointer-events:none;white-space:nowrap}
+.chat:hover .tip,.chat:focus-visible .tip{opacity:1;transform:none}
+.chat .ico{width:62px;height:62px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 6px 20px rgba(15,42,67,.35);transition:transform .2s,background .2s}
+.chat:hover .ico{transform:scale(1.07);background:var(--blue)}
+.chat svg{width:30px;height:30px}
+
+@media(max-width:860px){
+  nav a:not(.btn){display:none}
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .hero-v{width:200px;order:-1;justify-self:start}
+  .hero .wrap{min-height:0}
+  .chain{grid-template-columns:1fr}
+  .step + .step{margin-left:0;border-left:0;border-top-width:6px}
+  section{padding:68px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="v" viewBox="0 0 252 233">
+    <polygon points="0,0 71,0 125,131 179,0 252,0 155,233 97,233" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="VECTOPACK – Startseite">
+      <svg viewBox="0 0 252 233" aria-hidden="true">
+        <use href="#v" style="color:#0F2A43"/>
+        <g fill="#F26B1D"><rect x="89" y="5" width="74" height="21"/><rect x="99" y="36" width="54" height="20"/><rect x="109" y="66" width="34" height="16"/></g>
+      </svg>
+      <span class="word">VECTO<b>PACK</b></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#prozess">Prozesskette</a>
+      <a href="#portfolio">Anlagenportfolio</a>
+      <a href="#ueber-uns">Unternehmen</a>
+      <a class="btn" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Komplettlinien für Schüttgut, aus einer Hand.</h1>
+        <p>VECTOPACK Maschinenbau plant und baut Anlagen, die Pulver und Granulate abfüllen, palettieren und transportsicher wickeln – als durchgängige Linie statt als Insellösung.</p>
+        <div class="cta">
+          <a class="btn" href="#prozess">Prozesskette ansehen</a>
+          <a class="btn ghost" href="#kontakt">Anlage anfragen</a>
+        </div>
+      </div>
+      <div class="hero-v" aria-hidden="true">
+        <svg viewBox="0 0 252 233">
+          <use href="#v" style="color:#fff"/>
+          <g fill="#F26B1D">
+            <rect class="b b1" x="89" y="5" width="74" height="21"/>
+            <rect class="b b2" x="99" y="36" width="54" height="20"/>
+            <rect class="b b3" x="109" y="66" width="34" height="16"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section id="prozess" class="mist">
+    <div class="wrap">
+      <h2>Drei Stationen. Eine durchgängige Prozesskette.</h2>
+      <p class="lead">Unsere schüttguttechnischen Anlagen decken den Weg vom losen Produkt bis zur versandfertigen Palette ab.</p>
+      <div class="chain">
+        <article class="step">
+          <div class="n">Station 1</div>
+          <h3>Dosieren &amp; Abfüllen</h3>
+          <p>Präzise Abfüllung von Pulvern und Granulaten mit integrierter Vakuumentlüftung.</p>
+          <div class="model">GraviPack 4000<span>Präzision &amp; Staubminderung</span></div>
+        </article>
+        <article class="step">
+          <div class="n">Station 2</div>
+          <h3>Palettierung</h3>
+          <p>Vollautomatische Lagen-Palettierung der Gebinde für den sicheren Transport.</p>
+          <div class="model">RoboStack L-800<span>Stabilität &amp; Lastoptimierung</span></div>
+        </article>
+        <article class="step">
+          <div class="n">Station 3</div>
+          <h3>Stretchwickeln</h3>
+          <p>Abschließende Stretchwicklung mit optimaler Vordehnung zur Transportsicherung.</p>
+          <div class="model">HelixWrap Ultra<span>Materialeffizienz &amp; Sicherung</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <h2>Anlagenportfolio im Überblick</h2>
+      <p class="lead">Jede Systemkomponente übernimmt eine klar definierte Aufgabe in der Linie.</p>
+      <div class="tablewrap mist" style="background:var(--white);border:1px solid var(--line)">
+        <table>
+          <thead>
+            <tr><th scope="col">Systemkomponente</th><th scope="col">Modell</th><th scope="col">Primärfunktion</th><th scope="col">Technologiefokus</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Dosiersystem</th><td>GraviPack 4000</td><td>Vakuum-Abfüllung</td><td>Präzision &amp; Staubminderung</td></tr>
+            <tr><th scope="row">Palettierstation</th><td>RoboStack L-800</td><td>Lagen-Palettierung</td><td>Stabilität &amp; Lastoptimierung</td></tr>
+            <tr><th scope="row">Wickelmaschine</th><td>HelixWrap Ultra</td><td>Stretchwicklung</td><td>Materialeffizienz &amp; Sicherung</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Die detaillierten Leistungswerte werden je nach Anlage individuell konfiguriert und bereitgestellt.</p>
+    </div>
+  </section>
+
+  <section id="ueber-uns" class="mist">
+    <div class="wrap about">
+      <div>
+        <h2>Spezialmaschinenbau für die Verpackungsindustrie</h2>
+        <p class="lead">Die VECTOPACK Maschinenbau GmbH ist Gesamtanbieter für schüttguttechnische Komplettlinien. Palettieranlagen und Haubenstretcher gehören ebenso zu unserem Programm wie die vorgelagerte Abfüll- und Dosiertechnik.</p>
+      </div>
+      <div class="facts">
+        <div><strong>Gesamtanbieter</strong><span>Abfüllen, Palettieren und Wickeln aus einer Hand.</span></div>
+        <div><strong>Individuell konfiguriert</strong><span>Leistungswerte und Ausstattung richten sich nach Ihrer Anlage.</span></div>
+        <div><strong>Transportsicher</strong><span>Lagenstabilität und optimierte Vordehnung schützen die Ladung.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact">
+    <div class="wrap">
+      <div>
+        <h2>Welche Linie brauchen Sie?</h2>
+        <p>Stellen Sie Ihre technische Frage direkt im Chat – oder lassen Sie sich zu Ihrer Anlage beraten.</p>
+      </div>
+      <a class="btn" href="http://localhost:5678/webhook/2787540f-c5c2-4aea-ab19-19447e299d68/chat" target="_blank" rel="noopener">Chat starten</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="word">VECTO<b style="color:var(--orange)">PACK</b></span>
+    <span>VECTOPACK Maschinenbau GmbH · Palettieranlagen · Haubenstretcher</span>
+  </div>
+</footer>
+
+<a class="chat" href="http://localhost:5678/webhook/2787540f-c5c2-4aea-ab19-19447e299d68/chat" target="_blank" rel="noopener" aria-label="Chatbot öffnen">
+  <span class="tip">Fragen? Zum Chat</span>
+  <span class="ico">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#0F2A43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg>
+  </span>
+</a>
+
+</body>
+</html>
