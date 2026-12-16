@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Beispielprojekte – Felix Bormann</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --blue: #71A57B;
+            --blue-hover: #71A57B;
+            --blue-light: #ebf7ee;
+            --bg-color: #F4F6F5;
+            --card-bg: #FFFFFF;
+            --text-main: #1F2937;
+            --text-muted: #6B7280;
+            --border-color: #E5E7EB;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            background: var(--card-bg);
+            border-radius: 24px;
+            box-shadow: 0 12px 36px rgba(0, 128, 47, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+            padding: 36px 24px;
+            text-align: center;
+            border-top: 6px solid var(--blue);
+        }
+
+        .avatar2 {
+            margin: 0 auto 0px;
+            color: var(--blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        h1 {
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: var(--text-main);
+            letter-spacing: -0.3px;
+        }
+
+        .subtitle {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            margin-bottom: 28px;
+            line-height: 1.45;
+        }
+
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .btn-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 20px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: var(--text-main);
+            background: #FFFFFF;
+            border: 1.5px solid var(--border-color);
+            transition: all 0.22s ease-in-out;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .btn-card:hover {
+            border-color: var(--blue);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 128, 47, 0.14);
+        }
+
+        .btn-content {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-align: left;
+        }
+
+        .btn-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        .icon-projekt {
+            background: var(--blue-light);
+            color: var(--blue);
+        }
+
+         /* Bild statt Emoji im Icon-Kästchen */
+        .btn-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .btn-text h2 {
+            font-size: 14.5px;
+            font-weight: 600;
+            margin-bottom: 2px;
+            color: var(--text-main);
+        }
+
+        .btn-text p {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .arrow {
+            color: #9CA3AF;
+            font-size: 19px;
+            font-weight: 600;
+            transition: transform 0.2s, color 0.2s;
+            margin-left: 8px;
+        }
+
+        .btn-card:hover .arrow {
+            color: var(--blue);
+            transform: translateX(4px);
+        }
+
+        /* --- Passwort-Abfrage --- */
+        .login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 14px;
+            border: 1.5px solid var(--border-color);
+            font-size: 15px;
+            color: var(--text-main);
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .login-form input:focus {
+            border-color: var(--blue);
+        }
+
+        .login-form button {
+            padding: 14px 16px;
+            border-radius: 14px;
+            border: none;
+            background: var(--blue);
+            color: #FFFFFF;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .login-form button:hover { opacity: 0.9; }
+        .login-form button:disabled { opacity: 0.6; cursor: wait; }
+
+        .fehler {
+            color: #B91C1C;
+            font-size: 13px;
+            min-height: 18px;
+        }
+
+        .zurueck {
+            display: inline-block;
+            margin-top: 22px;
+            font-size: 13px;
+            color: var(--blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .zurueck:hover { text-decoration: underline; }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 11.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 16px;
+        }
+
+        .versteckt { display: none !important; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="FB-Logo-mit Karo.png" alt="FB" width="55" height="55">
+        <p></p>
+        <h1>Beispielprojekte</h1>
+        <div class="avatar2">Felix Bormann</div>
+        <p class="subtitle">Ausgewählte Arbeiten & Projekte</p>
+
+        <!-- Passwort-Abfrage (wird nach richtiger Eingabe ausgeblendet) -->
+        <form id="login" class="login-form" autocomplete="off">
+            <p class="subtitle" style="margin-bottom: 4px;">🔒 Dieser Bereich ist passwortgeschützt.</p>
+            <input id="passwort" type="password" placeholder="Passwort eingeben" aria-label="Passwort" autofocus>
+            <button id="entsperren" type="submit">Entsperren</button>
+            <div id="fehler" class="fehler" role="alert"></div>
+        </form>
+
+        <!-- Hier werden nach dem Entsperren die Buttons angezeigt -->
+        <div id="inhalt" class="links-list versteckt"></div>
+
+        <a href="index.html" class="zurueck">← Zurück zum Profil</a>
+
+        <div class="footer">
+            Digitale Bewerbungsunterlagen • Vertraulich
+        </div>
+    </div>
+
+    <script>
+        /* =====================================================================
+           VERSCHLÜSSELTER INHALT
+           Diese eine Zeile enthält deine Buttons – verschlüsselt mit deinem
+           Passwort (AES-256-GCM). Das Passwort selbst steht NICHT in dieser
+           Datei. Neue Zeile erzeugen: Datei "verschluesseln-werkzeug.html"
+           im Browser öffnen, Buttons + Passwort eingeben und die erzeugte
+           Zeile hier komplett ersetzen.
+           ===================================================================== */
+       const VERSCHLUESSELT = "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";
+        /* ===================================================================== */
+
+        const ITERATIONEN = 310000;
+
+        function base64ZuBytes(b64) {
+            const bin = atob(b64);
+            const bytes = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            return bytes;
+        }
+
+        async function entschluesseln(passwort) {
+            const daten = base64ZuBytes(VERSCHLUESSELT);
+            const salt = daten.slice(0, 16);
+            const iv = daten.slice(16, 28);
+            const geheim = daten.slice(28);
+            const basis = await crypto.subtle.importKey(
+                "raw", new TextEncoder().encode(passwort), "PBKDF2", false, ["deriveKey"]);
+            const schluessel = await crypto.subtle.deriveKey(
+                { name: "PBKDF2", salt, iterations: ITERATIONEN, hash: "SHA-256" },
+                basis, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+            const klar = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, schluessel, geheim);
+            return new TextDecoder().decode(klar);
+        }
+
+        function anzeigen(html) {
+            const inhalt = document.getElementById("inhalt");
+            inhalt.innerHTML = html;
+            inhalt.classList.remove("versteckt");
+            document.getElementById("login").classList.add("versteckt");
+        }
+
+        async function versuchen(passwort) {
+            try {
+                anzeigen(await entschluesseln(passwort));
+                return true;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        document.getElementById("login").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const knopf = document.getElementById("entsperren");
+            const fehler = document.getElementById("fehler");
+            const feld = document.getElementById("passwort");
+            fehler.textContent = "";
+            if (!window.crypto || !crypto.subtle) {
+                fehler.textContent = "Dein Browser unterstützt die Entschlüsselung nicht (nur über https möglich).";
+                return;
+            }
+            knopf.disabled = true;
+            knopf.textContent = "Prüfe …";
+            const ok = await versuchen(feld.value);
+            knopf.disabled = false;
+            knopf.textContent = "Entsperren";
+            if (!ok) {
+                fehler.textContent = "Falsches Passwort. Bitte erneut versuchen.";
+                feld.select();
+            }
+        });
+
+        // Seite wieder sperren: Es wird nichts gespeichert. Beim Verlassen der Seite
+        // und beim Zurückkommen über die Zurück-Taste (Browser-Cache) werden die
+        // Buttons gelöscht und das Passwort muss erneut eingegeben werden.
+        function sperren() {
+            const inhalt = document.getElementById("inhalt");
+            inhalt.innerHTML = "";
+            inhalt.classList.add("versteckt");
+            document.getElementById("login").classList.remove("versteckt");
+            document.getElementById("passwort").value = "";
+            document.getElementById("fehler").textContent = "";
+        }
+        sessionStorage.removeItem("bp-pw"); // alte Freischaltung aus der vorherigen Version entfernen
+        window.addEventListener("pagehide", sperren);
+        window.addEventListener("pageshow", (e) => { if (e.persisted) sperren(); });
+    </script>
+</body>
+</html>
